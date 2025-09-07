@@ -1,0 +1,54 @@
+<svg width="200" height="150" viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#0a0b1e"/>
+  
+  <!-- Grid lines -->
+  <g stroke="#1a1b3e" stroke-width="0.5">
+    <line x1="0" y1="30" x2="200" y2="30"/>
+    <line x1="0" y1="60" x2="200" y2="60"/>
+    <line x1="0" y1="90" x2="200" y2="90"/>
+    <line x1="0" y1="120" x2="200" y2="120"/>
+  </g>
+  
+  <!-- Candlesticks -->
+  <!-- Bullish candle -->
+  <g transform="translate(20, 0)">
+    <line x1="5" y1="40" x2="5" y2="100" stroke="#10b981" stroke-width="2"/> <!-- Wick -->
+    <rect x="0" y="60" width="10" height="30" fill="#10b981"/> <!-- Body -->
+  </g>
+  
+  <!-- Bearish candle -->
+  <g transform="translate(45, 0)">
+    <line x1="5" y1="50" x2="5" y2="110" stroke="#ef4444" stroke-width="2"/> <!-- Wick -->
+    <rect x="0" y="70" width="10" height="25" fill="#ef4444"/> <!-- Body -->
+  </g>
+  
+  <!-- Doji -->
+  <g transform="translate(70, 0)">
+    <line x1="5" y1="60" x2="5" y2="100" stroke="#cbd5e1" stroke-width="2"/> <!-- Wick -->
+    <rect x="4" y="80" width="2" height="2" fill="#cbd5e1"/> <!-- Small body -->
+  </g>
+  
+  <!-- Bullish engulfing -->
+  <g transform="translate(95, 0)">
+    <line x1="5" y1="50" x2="5" y2="110" stroke="#ef4444" stroke-width="1"/> <!-- Previous wick -->
+    <rect x="0" y="70" width="10" height="20" fill="#ef4444" opacity="0.5"/> <!-- Previous body -->
+    <line x1="5" y1="40" x2="5" y2="120" stroke="#10b981" stroke-width="2"/> <!-- Current wick -->
+    <rect x="0" y="60" width="10" height="40" fill="#10b981"/> <!-- Current body -->
+  </g>
+  
+  <!-- Hammer -->
+  <g transform="translate(120, 0)">
+    <line x1="5" y1="70" x2="5" y2="110" stroke="#10b981" stroke-width="2"/> <!-- Wick -->
+    <rect x="0" y="90" width="10" height="10" fill="#10b981"/> <!-- Small body -->
+  </g>
+  
+  <!-- Shooting star -->
+  <g transform="translate(145, 0)">
+    <line x1="5" y1="50" x2="5" y2="90" stroke="#ef4444" stroke-width="2"/> <!-- Wick -->
+    <rect x="0" y="85" width="10" height="10" fill="#ef4444"/> <!-- Small body -->
+  </g>
+  
+  <!-- Price line -->
+  <polyline points="10,80 30,75 50,85 70,70 90,65 110,75 130,60 150,65 170,55 190,60" 
+           fill="none" stroke="#8b5cf6" stroke-width="2" opacity="0.7"/>
+</svg>
